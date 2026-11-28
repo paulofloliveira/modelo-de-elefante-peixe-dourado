@@ -23,4 +23,4 @@ Arquivos `README.md` novos ou atualizados. Para manter os arquivos atuais sem al
 
 ## Instruções completas
 
-O assistente segue as [instruções da skill Documentar uma base de código](../../../skills/egm-bootstrap/SKILL.md) no repositório.
+O assistente segue as [instruções da skill Documentar uma base de código](../../../../../skills/egm-bootstrap/SKILL.md) no repositório.

@@ -28,4 +28,4 @@ for the opening schedule and responsibilities.
 
 ## Instruções completas
 
-O assistente segue as [instruções da skill Revisão personalizada](../../../skills/egm-review-loop/SKILL.md) no repositório.
+O assistente segue as [instruções da skill Revisão personalizada](../../../../../skills/egm-review-loop/SKILL.md) no repositório.

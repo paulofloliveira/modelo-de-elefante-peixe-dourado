@@ -5,7 +5,7 @@ SPDX-License-Identifier: Apache-2.0
 
 # Integração com o Cursor (experimental)
 
-Este adaptador tem como alvo o Agent local do Cursor. Instalação, fluxo de trabalho e isolamento continuam não verificados. Ainda não inclua o Cursor na tabela de hosts suportados. Veja o [design](designs/additional-harnesses.md) e a [issue #145](https://github.com/google/elephant-goldfish-model/issues/145).
+Este adaptador tem como alvo o Agent local do Cursor. Instalação, fluxo de trabalho e isolamento continuam não verificados. Ainda não inclua o Cursor na tabela de hosts suportados. Veja o [design](../../../docs/designs/additional-harnesses.md) e a [issue #145](https://github.com/google/elephant-goldfish-model/issues/145).
 
 ## Interface e versão
 

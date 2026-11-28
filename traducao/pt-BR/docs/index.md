@@ -7,7 +7,7 @@
 | [Primeiros passos](getting_started.md) e [FAQ](faq.md) | Instalação e uso no dia a dia. |
 | [Harnesses](harnesses.md), [Claude](claude.md) e [Codex](codex.md) | Instalação e execução específicas de cada host. |
 | [Documentos de design](https://github.com/google/elephant-goldfish-model/blob/main/docs/designs/README.md) | Arquitetura, justificativa do fluxo de trabalho e planos de implementação. |
-| [Recursos de runtime compartilhados](../resources/README.md) | Regras de execução e padrões de revisão autoritativos. |
+| [Recursos de runtime compartilhados](../../../resources/README.md) | Regras de execução e padrões de revisão autoritativos. |
 | [Playbook de testes](https://github.com/google/elephant-goldfish-model/blob/main/TESTING.md) | Comandos e requisitos de evidência. |
 | [Relatórios de verificação do PR #103](https://github.com/google/elephant-goldfish-model/pull/103) | Resultados detalhados do harness e lacunas de verificação conhecidas. |
 

@@ -30,4 +30,4 @@ Um documento atualizado que contém as mudanças que você aprovou.
 
 ## Instruções completas
 
-O assistente segue as [instruções da skill Resolver achados](../../../skills/egm-resolve/SKILL.md) no repositório.
+O assistente segue as [instruções da skill Resolver achados](../../../../../skills/egm-resolve/SKILL.md) no repositório.

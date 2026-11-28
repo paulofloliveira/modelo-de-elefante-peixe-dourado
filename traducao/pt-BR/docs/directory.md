@@ -28,7 +28,7 @@ Claude é instalado a partir da raiz do repositório, então uma segunda cópia 
 manifesto aninhado do Claude que o Cowork rejeita. Para o diretório da Anthropic, o portal
 lê um repositório, um caminho de plugin e uma branch rastreada. Ele não aceita ZIP. Publique
 o runtime em uma branch gerada, conforme descrito em
-[Distribuição do Claude por branch de release](designs/claude_release_branch_distribution.md),
+[Distribuição do Claude por branch de release](../../../docs/designs/claude_release_branch_distribution.md),
 antes de enviar.
 Para o OpenAI, envie `egm-openai.zip`. A saída do build, por si só, não comprova a
 instalação, o suporte a fluxos de trabalho nem a aprovação no diretório.

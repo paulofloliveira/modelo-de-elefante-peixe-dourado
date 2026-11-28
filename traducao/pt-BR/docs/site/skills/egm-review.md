@@ -36,4 +36,4 @@ Um relatório para cada etapa, ou um relatório combinado. Uma revisão usa vár
 
 ## Instruções completas
 
-O assistente segue as [instruções da skill Revisão](../../../skills/egm-review/SKILL.md) no repositório.
+O assistente segue as [instruções da skill Revisão](../../../../../skills/egm-review/SKILL.md) no repositório.

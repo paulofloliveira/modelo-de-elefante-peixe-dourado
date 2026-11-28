@@ -24,4 +24,4 @@ Help students book a shared study space.
 
 ## Instruções completas
 
-O assistente segue as [instruções da skill Brainstorm](../../../skills/egm-brainstorm/SKILL.md) no repositório.
+O assistente segue as [instruções da skill Brainstorm](../../../../../skills/egm-brainstorm/SKILL.md) no repositório.

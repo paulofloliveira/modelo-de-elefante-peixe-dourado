@@ -5,7 +5,7 @@
 Este adaptador tem como alvo o OpenCode CLI **1.18.29**, com as interfaces V1 `task` e `permission`. Ele não tem como alvo as interfaces V2 `subagent` ou `permissions`.
 Verificações de instalação não comprovam suporte a fluxo de trabalho nem a isolamento.
 A aprovação dos mantenedores, os fluxos de trabalho reais e a verificação de isolamento continuam pendentes na [#146](https://github.com/google/elephant-goldfish-model/issues/146).
-A arquitetura proposta está em [o design de harnesses adicionais](designs/additional-harnesses.md).
+A arquitetura proposta está em [o design de harnesses adicionais](../../../docs/designs/additional-harnesses.md).
 
 ## Instalação
 

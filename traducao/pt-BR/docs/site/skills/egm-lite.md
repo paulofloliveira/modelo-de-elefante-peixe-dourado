@@ -29,4 +29,4 @@ Uma mudança de código testada, acompanhada de um checklist de execução em `e
 
 ## Instruções completas
 
-O assistente segue as [instruções da skill Lite](../../../skills/egm-lite/SKILL.md) no repositório.
+O assistente segue as [instruções da skill Lite](../../../../../skills/egm-lite/SKILL.md) no repositório.

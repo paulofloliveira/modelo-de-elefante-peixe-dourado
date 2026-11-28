@@ -23,4 +23,4 @@ Um documento de design em `design_draft.md`. Continue para a [Revisão](egm-revi
 
 ## Instruções completas
 
-O assistente segue as [instruções da skill Rascunho](../../../skills/egm-draft/SKILL.md) no repositório.
+O assistente segue as [instruções da skill Rascunho](../../../../../skills/egm-draft/SKILL.md) no repositório.

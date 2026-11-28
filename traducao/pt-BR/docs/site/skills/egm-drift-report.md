@@ -23,4 +23,4 @@ Um arquivo de relatório datado que lista as diferenças de cada documento. Um d
 
 ## Instruções completas
 
-O assistente segue as [instruções da skill Verificar drift](../../../skills/egm-drift-report/SKILL.md) no repositório.
+O assistente segue as [instruções da skill Verificar drift](../../../../../skills/egm-drift-report/SKILL.md) no repositório.
